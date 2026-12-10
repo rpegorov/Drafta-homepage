@@ -5,6 +5,15 @@
     <description>Обновления Drafta</description>
     <language>ru</language>
     <item>
+      <title>1.5.2</title>
+      <pubDate>Thu, 10 Dec 2026 21:55:44 +0300</pubDate>
+      <sparkle:version>1.5.2</sparkle:version>
+      <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Edit a table cell directly in Preview. Tab and Shift-Tab move between cells, and Undo restores changes through the editor history.&lt;/li&gt;&lt;li&gt;Choose Copy Note ID from a note’s context menu to share its stable identifier with an agent.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/rpegorov/Drafta-releases/releases/download/v1.5.2/Drafta-1.5.2.dmg" type="application/octet-stream" length="24174803" sparkle:edSignature="2xlPvu7uLaaNnHJ2pQljPiURlB3S+2ubkgHS8Grku11BR96fnZG6L9h1OEx+3AwmGH4dI0LspzI4QJhqrotwDA==" />
+    </item>
+    <item>
       <title>1.5.1</title>
       <pubDate>Sun, 25 Oct 2026 17:31:28 +0300</pubDate>
       <sparkle:version>1.5.1</sparkle:version>
