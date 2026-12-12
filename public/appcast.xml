@@ -5,6 +5,15 @@
     <description>Обновления Drafta</description>
     <language>ru</language>
     <item>
+      <title>1.6.0</title>
+      <pubDate>Sat, 12 Dec 2026 03:00:40 +0300</pubDate>
+      <sparkle:version>1.6.0</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Explore linked notes on a star map. Direct neighbours keep their direction as you switch depth, and light travels along the connections. Reduce Motion keeps the map still.&lt;/li&gt;&lt;li&gt;Find nested tags by name or full path even when the Tags section is folded. Clearing the search restores the previous tree.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/rpegorov/Drafta-releases/releases/download/v1.6.0/Drafta-1.6.0.dmg" type="application/octet-stream" length="24159962" sparkle:edSignature="ZKdJ6TWBw3+o7HPMZLDqvc/CzXRcPT7WRT4P/gbdZFrPUgNewUAzjwShbinhJOqpqoNqSrIq8Zy99YAf1ttHCQ==" />
+    </item>
+    <item>
       <title>1.5.2</title>
       <pubDate>Thu, 10 Dec 2026 21:55:44 +0300</pubDate>
       <sparkle:version>1.5.2</sparkle:version>
