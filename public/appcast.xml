@@ -5,6 +5,15 @@
     <description>Обновления Drafta</description>
     <language>ru</language>
     <item>
+      <title>1.6.1</title>
+      <pubDate>Sun, 13 Dec 2026 02:05:54 +0300</pubDate>
+      <sparkle:version>1.6.1</sparkle:version>
+      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Reveal the saved password for your own CouchDB server in Settings → Sync with Touch ID. The password hides after 20 seconds or when you leave the window.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/rpegorov/Drafta-releases/releases/download/v1.6.1/Drafta-1.6.1.dmg" type="application/octet-stream" length="24205806" sparkle:edSignature="/u+jY5yeuU0c6sgVYyfu0XWA09xBSB58xtzTWaJhu1+H6HEF9QEqLhUq2N8NU+BjkbyPXixPCOK4kTb1TJyiDg==" />
+    </item>
+    <item>
       <title>1.6.0</title>
       <pubDate>Sat, 12 Dec 2026 03:00:40 +0300</pubDate>
       <sparkle:version>1.6.0</sparkle:version>
