@@ -5,6 +5,15 @@
     <description>Обновления Drafta</description>
     <language>ru</language>
     <item>
+      <title>1.6.2</title>
+      <pubDate>Sun, 13 Dec 2026 14:28:45 +0300</pubDate>
+      <sparkle:version>1.6.2</sparkle:version>
+      <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Edit text directly in Preview tables. Long entries wrap inside the cell, and you can see bold text, code and links without Markdown symbols.&lt;/li&gt;&lt;li&gt;Change a link label without losing its destination. Pasting multiple lines or text with a vertical bar keeps the text in one cell.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/rpegorov/Drafta-releases/releases/download/v1.6.2/Drafta-1.6.2.dmg" type="application/octet-stream" length="24206285" sparkle:edSignature="2hozuW29d/+AsLZjkGsPRjWUn/UQ2S9Cn8SkGkRpKuftnEdNARjUlUpHgDmBDi5ju9ep9Ruh4GvsO75yX7c+CA==" />
+    </item>
+    <item>
       <title>1.6.1</title>
       <pubDate>Sun, 13 Dec 2026 02:05:54 +0300</pubDate>
       <sparkle:version>1.6.1</sparkle:version>
