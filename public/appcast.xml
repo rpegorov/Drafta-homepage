@@ -5,6 +5,15 @@
     <description>Обновления Drafta</description>
     <language>ru</language>
     <item>
+      <title>1.6.3</title>
+      <pubDate>Wed, 23 Dec 2026 19:52:05 +0300</pubDate>
+      <sparkle:version>1.6.3</sparkle:version>
+      <sparkle:shortVersionString>1.6.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Drafta now ignores hex colors, common compiler directives, formula errors, and CSS selectors when detecting tags in prose.&lt;/li&gt;&lt;li&gt;Hyphenated labels such as &lt;code&gt;#manual-checks&lt;/code&gt; stay together at the end of a line or in a tag list.&lt;/li&gt;&lt;li&gt;Escape a literal example with a backslash to keep it out of the tag list. Attached tags are unchanged.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/rpegorov/Drafta-releases/releases/download/v1.6.3/Drafta-1.6.3.dmg" type="application/octet-stream" length="24256802" sparkle:edSignature="MWurUgUHRstLG3KGgztt5VOhk8p9IJv2MZZrl4Xbop3PUujQOPOs6Ialc7tBhrWc3xScPtTWD87NWr/oRy5sDw==" />
+    </item>
+    <item>
       <title>1.6.2</title>
       <pubDate>Sun, 13 Dec 2026 14:28:45 +0300</pubDate>
       <sparkle:version>1.6.2</sparkle:version>
