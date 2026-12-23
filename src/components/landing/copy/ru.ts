@@ -1,7 +1,7 @@
 /* Русский текст лендинга. Переписан голосом бренда по эталону
    (c497677:ru/index.html); все факты эталона сохранены. */
 
-import { releases } from '../../../lib/config';
+import { releases, webApp } from '../../../lib/config';
 import type { LandingCopy } from './types';
 
 const mono = (text: string): string => `<span class="mono" translate="no">${text}</span>`;
@@ -19,8 +19,11 @@ export const ru: LandingCopy = {
     lead:
       'Вложенные блокноты, подсветка 50+ языков, предпросмотр Mermaid и KaTeX, теги, статусы, история ревизий с диффами. Каждая заметка — обычный файл .md с YAML front-matter: его откроет любой редактор, сегодня и через десять лет.',
     download: 'Скачать для macOS',
+    openWebApp: 'Открыть веб-приложение',
     pricing: 'Смотреть тарифы',
     platform: 'macOS 15 или новее · Apple Silicon и Intel',
+    mobileAvailability: 'Веб-приложение (PWA) уже можно установить на телефон или планшет.',
+    desktopUpcoming: 'Приложения для Windows и Linux выйдут скоро.',
     shot: {
       slot: 'editor',
       alt: 'Drafta на macOS: в сайдбаре блокноты, статусы и теги, в центре список заметок, справа заметка в Markdown с номерами строк и оглавлением.',
@@ -248,8 +251,12 @@ export const ru: LandingCopy = {
         html: 'В двух местах, и оба ваши. Локально — обычные Markdown-файлы в папке библиотеки плюс ревизии. В облаке — по умолчанию хранилище через аккаунт Drafta, оно входит в квоту тарифа. Не хотите им пользоваться — подключите свой CouchDB: без квоты, локально или на своём сервере.',
       },
       {
-        q: 'А если у меня Windows или Linux?',
-        html: 'Пока нет. macOS доступен сегодня; Windows и Linux запланированы на Rust и Tauri. Это в <a href="#roadmap">роадмапе</a>, а не в приложении.',
+        q: 'Как установить Drafta на телефон или планшет?',
+        html: `На iPhone и iPad откройте <a href="${webApp}">Drafta</a> в Safari. В меню «Поделиться» выберите «На экран „Домой“». Если есть переключатель «Открывать как веб-приложение», включите его и нажмите «Добавить». На Android откройте Drafta в Chrome и выберите установку приложения в меню браузера.`,
+      },
+      {
+        q: 'Когда выйдут приложения для Windows и Linux?',
+        html: 'Приложения для обеих платформ выйдут скоро. Следите за статусом в <a href="#roadmap">роадмапе</a>.',
       },
     ],
   },
@@ -266,6 +273,12 @@ export const ru: LandingCopy = {
         html: 'редактор целиком: CodeMirror 6, блокноты, теги, статусы, темы, история ревизий, импорт и экспорт, AI-ассистент, MCP-сервер, облачная синхронизация и собственный CouchDB, автообновление.',
       },
       {
+        status: 'done',
+        statusLabel: 'Доступно',
+        name: 'Веб-приложение (PWA)',
+        html: `<a href="${webApp}">откройте Drafta</a> в браузере и добавьте на главный экран телефона или планшета.`,
+      },
+      {
         status: 'progress',
         statusLabel: 'В работе',
         name: 'Нотаризация и Developer ID',
@@ -279,9 +292,9 @@ export const ru: LandingCopy = {
       },
       {
         status: 'planned',
-        statusLabel: 'Запланировано',
+        statusLabel: 'Скоро',
         name: 'Windows и Linux',
-        html: 'сборка на Rust и Tauri. Запланировано, не начато: приложение для macOS идёт первым.',
+        html: 'настольные версии редактора Markdown.',
       },
     ],
   },

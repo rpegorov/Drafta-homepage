@@ -2,7 +2,7 @@
    the brand's voice, not a translation of the Russian page; every fact of the
    reference is kept. */
 
-import { releases } from '../../../lib/config';
+import { releases, webApp } from '../../../lib/config';
 import type { LandingCopy } from './types';
 
 const mono = (text: string): string => `<span class="mono" translate="no">${text}</span>`;
@@ -20,8 +20,11 @@ export const en: LandingCopy = {
     lead:
       'Nested notebooks, highlighting for 50+ languages, Mermaid and KaTeX preview, tags, statuses and revision history with diffs. Every note is a plain .md file with YAML front-matter — any editor opens it, today and in ten years.',
     download: 'Download for macOS',
+    openWebApp: 'Open web app',
     pricing: 'See pricing',
     platform: 'macOS 15 or later · Apple Silicon & Intel',
+    mobileAvailability: 'The web app (PWA) is now available to install on your phone or tablet.',
+    desktopUpcoming: 'Windows and Linux apps are coming soon.',
     shot: {
       slot: 'editor',
       alt: 'Drafta on macOS: notebooks, statuses and tags in the sidebar, the note list, and a Markdown note open in the editor with line numbers and a table of contents.',
@@ -249,8 +252,12 @@ export const en: LandingCopy = {
         html: 'In two places, both yours. Locally: plain Markdown files in your library folder, plus revisions. In the cloud: storage through your Drafta account by default, and that is what the plan’s quota covers. Rather not use it? Connect your own CouchDB — no quota, locally or on your own server.',
       },
       {
-        q: 'What if I use a PC or Linux?',
-        html: 'Not yet. macOS is available today; Windows and Linux are planned on Rust and Tauri. That lives in the <a href="#roadmap">roadmap</a>, not in the app.',
+        q: 'How do I install Drafta on my phone or tablet?',
+        html: `On iPhone or iPad, open <a href="${webApp}">Drafta</a> in Safari. Choose Add to Home Screen from the Share menu. Turn on Open as Web App if prompted, then tap Add. On Android, open Drafta in Chrome and choose the install option from the browser menu.`,
+      },
+      {
+        q: 'When are the Windows and Linux apps coming?',
+        html: 'Apps for both platforms are coming soon. Check the <a href="#roadmap">roadmap</a> for updates.',
       },
     ],
   },
@@ -267,6 +274,12 @@ export const en: LandingCopy = {
         html: 'the full editor: CodeMirror 6, notebooks, tags, statuses, themes, revision history, import and export, AI assistant, MCP server, cloud sync and your own CouchDB, auto-update.',
       },
       {
+        status: 'done',
+        statusLabel: 'Available',
+        name: 'Web app (PWA)',
+        html: `<a href="${webApp}">open Drafta</a> in your browser and add it to your phone or tablet’s home screen.`,
+      },
+      {
         status: 'progress',
         statusLabel: 'In progress',
         name: 'Notarisation and Developer ID',
@@ -280,9 +293,9 @@ export const en: LandingCopy = {
       },
       {
         status: 'planned',
-        statusLabel: 'Planned',
+        statusLabel: 'Coming soon',
         name: 'Windows and Linux',
-        html: 'a Rust and Tauri build. Planned, not started; the macOS app comes first.',
+        html: 'desktop editions of the Markdown editor.',
       },
     ],
   },
