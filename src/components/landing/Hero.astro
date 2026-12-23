@@ -2,7 +2,7 @@
 /* Hero: eyebrow, the page's one <h1>, lead, the screen's one primary button,
    platform line and the editor screenshot. */
 import Shot from './Shot.astro';
-import { releases } from '../../lib/config';
+import { releases, webApp } from '../../lib/config';
 import type { LandingCopy } from './copy/types';
 
 interface Props {
@@ -18,9 +18,14 @@ const { copy } = Astro.props;
       <p class="lead">{copy.lead}</p>
       <div class="hero__actions">
         <a class="btn btn--primary btn--lg" href={releases}>{copy.download}</a>
+        <a class="btn btn--ghost btn--lg" href={webApp}>{copy.openWebApp}</a>
         <a class="btn btn--ghost btn--lg" href="#pricing">{copy.pricing}</a>
       </div>
-      <p class="hero__meta">{copy.platform}</p>
+      <p class="hero__meta">
+        {copy.platform}<br />
+        {copy.mobileAvailability}<br />
+        {copy.desktopUpcoming}
+      </p>
     </div>
     <Shot shot={copy.shot} layout="hero" />
   </div>

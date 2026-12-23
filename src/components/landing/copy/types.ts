@@ -59,8 +59,11 @@ export interface LandingCopy {
     title: string;
     lead: string;
     download: string;
+    openWebApp: string;
     pricing: string;
     platform: string;
+    mobileAvailability: string;
+    desktopUpcoming: string;
     shot: Shot;
   };
   factsLabel: string;

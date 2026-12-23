@@ -20,6 +20,7 @@ export const endpoints = {
 } as const;
 
 export const releases = 'https://github.com/rpegorov/drafta-releases/releases/latest';
+export const webApp = 'https://app.drafta.org/';
 
 export const verifyPage = '/verify/';
 
